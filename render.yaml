@@ -2,7 +2,7 @@ services:
   - type: web
     name: esg-sustainability-intelligence-platform
     runtime: docker
-    plan: starter
+    plan: free
     healthCheckPath: /api/health
     envVars:
       - key: APP_ENV
@@ -11,3 +11,5 @@ services:
         value: auto
       - key: EMISSION_FACTOR_VERSION
         value: "2025.1"
+      - key: AUTH_SECRET
+        generateValue: true
