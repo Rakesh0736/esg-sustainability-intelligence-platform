@@ -8,3 +8,7 @@ frontend/dist/
 data/uploads/
 data/reports/
 .pytest_cache/
+
+# Editor and generated files
+.vscode/
+*.tsbuildinfo
