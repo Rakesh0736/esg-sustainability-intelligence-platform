@@ -1,0 +1,16 @@
+Ref_ID,Sustainability_Prompt,Pillar,Standard,Unit
+SUP-01,Disclose total purchased grid electricity consumed in FY2025.,E,BRSR-P6-E1,MWh
+SUP-02,How much renewable solar/wind electricity was consumed?,E,GRI-302-1,MWh
+SUP-03,State total Scope 1 direct GHG emissions.,E,GRI-305-1,tCO2e
+SUP-04,Report Scope 2 location-based GHG emissions.,E,GRI-305-2,tCO2e
+SUP-05,Report Scope 2 market-based GHG emissions.,E,GHGP-S2,tCO2e
+SUP-06,What are total Scope 3 value chain emissions?,E,IFRS-S2,tCO2e
+SUP-07,Report total R-134a refrigerant leakage/top-up.,E,GRI-305-1,kg
+SUP-08,What is the operational waste diversion rate (%)?,E,BRSR-P6-E9,%
+SUP-09,Report total permanent employees (FTE).,S,BRSR-P3-S2,employees
+SUP-10,State Lost Time Injury Frequency Rate (LTIFR).,S,GRI-403-9,ratio
+SUP-11,How many workplace fatalities occurred?,S,GRI-403-9,count
+SUP-12,State board independence percentage.,G,BRSR-P1-G1,%
+SUP-13,State anti-corruption training completion coverage (%).,G,ESRS-G1-1,%
+SUP-14,Does the company maintain a whistleblower mechanism?,G,BRSR-P1-G1,text
+SUP-15,What is the company net-zero target year?,G,IFRS-S2-33,year

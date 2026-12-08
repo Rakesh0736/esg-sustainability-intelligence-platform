@@ -1,0 +1,326 @@
+{
+  "company": "Meridian GreenTech Ltd.",
+  "period": "2025",
+  "expected_extractions": {
+    "electricity_purchased_mwh": {
+      "value": 18450.0,
+      "unit": "MWh"
+    },
+    "renewable_electricity_mwh": {
+      "value": 6240.0,
+      "unit": "MWh"
+    },
+    "natural_gas_m3": {
+      "value": 145000.0,
+      "unit": "m3"
+    },
+    "petrol_liters": {
+      "value": 14200.0,
+      "unit": "liters"
+    },
+    "lpg_kg": {
+      "value": 3200.0,
+      "unit": "kg"
+    },
+    "refrigerant_r410a_kg": {
+      "value": 45.0,
+      "unit": "kg"
+    },
+    "waste_total_tonnes": {
+      "value": 920.0,
+      "unit": "tonnes"
+    },
+    "waste_recycled_tonnes": {
+      "value": 740.0,
+      "unit": "tonnes"
+    },
+    "waste_landfill_tonnes": {
+      "value": 180.0,
+      "unit": "tonnes"
+    },
+    "total_employees": {
+      "value": 1450.0,
+      "unit": "employees"
+    },
+    "female_employees_pct": {
+      "value": 31.4,
+      "unit": "%"
+    },
+    "ltifr": {
+      "value": 0.42,
+      "unit": "ratio"
+    },
+    "fatalities_count": {
+      "value": 0.0,
+      "unit": "count"
+    },
+    "board_independence_pct": {
+      "value": 50.0,
+      "unit": "%"
+    },
+    "anti_corruption_training_pct": {
+      "value": 96.5,
+      "unit": "%"
+    },
+    "revenue_musd": {
+      "value": 185.0,
+      "unit": "MUSD"
+    }
+  },
+  "expected_conflicts": [
+    "water_withdrawal_m3",
+    "diesel_liters"
+  ],
+  "expected_questionnaire_50q": [
+    {
+      "external_code": "INQ-001",
+      "expected_metric_key": "electricity_purchased_mwh",
+      "expected_outcome": "18450.0"
+    },
+    {
+      "external_code": "INQ-002",
+      "expected_metric_key": "renewable_electricity_mwh",
+      "expected_outcome": "6240.0"
+    },
+    {
+      "external_code": "INQ-003",
+      "expected_metric_key": "renewable_energy_pct",
+      "expected_outcome": "33.82"
+    },
+    {
+      "external_code": "INQ-004",
+      "expected_metric_key": "diesel_liters",
+      "expected_outcome": "CONFLICT_ESCALATED"
+    },
+    {
+      "external_code": "INQ-005",
+      "expected_metric_key": "natural_gas_m3",
+      "expected_outcome": "145000.0"
+    },
+    {
+      "external_code": "INQ-006",
+      "expected_metric_key": "petrol_liters",
+      "expected_outcome": "14200.0"
+    },
+    {
+      "external_code": "INQ-007",
+      "expected_metric_key": "lpg_kg",
+      "expected_outcome": "3200.0"
+    },
+    {
+      "external_code": "INQ-008",
+      "expected_metric_key": "refrigerant_r410a_kg",
+      "expected_outcome": "45.0"
+    },
+    {
+      "external_code": "INQ-009",
+      "expected_metric_key": "scope_1_tco2e",
+      "expected_outcome": "431.9794"
+    },
+    {
+      "external_code": "INQ-010",
+      "expected_metric_key": "scope_2_location_tco2e",
+      "expected_outcome": "13413.15"
+    },
+    {
+      "external_code": "INQ-011",
+      "expected_metric_key": "scope_2_market_tco2e",
+      "expected_outcome": "9584.85"
+    },
+    {
+      "external_code": "INQ-012",
+      "expected_metric_key": "scope_3_tco2e",
+      "expected_outcome": "12508.875"
+    },
+    {
+      "external_code": "INQ-013",
+      "expected_metric_key": "scope_1_2_location_total_tco2e",
+      "expected_outcome": "13845.1294"
+    },
+    {
+      "external_code": "INQ-014",
+      "expected_metric_key": "ghg_intensity_per_employee",
+      "expected_outcome": "9.5484"
+    },
+    {
+      "external_code": "INQ-015",
+      "expected_metric_key": "ghg_intensity_revenue",
+      "expected_outcome": "74.8388"
+    },
+    {
+      "external_code": "INQ-016",
+      "expected_metric_key": "water_withdrawal_m3",
+      "expected_outcome": "CONFLICT_ESCALATED"
+    },
+    {
+      "external_code": "INQ-017",
+      "expected_metric_key": "water_recycled_m3",
+      "expected_outcome": "41200.0"
+    },
+    {
+      "external_code": "INQ-018",
+      "expected_metric_key": "water_recycling_pct",
+      "expected_outcome": "MISSING_OR_CONFLICT"
+    },
+    {
+      "external_code": "INQ-019",
+      "expected_metric_key": "waste_total_tonnes",
+      "expected_outcome": "920.0"
+    },
+    {
+      "external_code": "INQ-020",
+      "expected_metric_key": "waste_recycled_tonnes",
+      "expected_outcome": "740.0"
+    },
+    {
+      "external_code": "INQ-021",
+      "expected_metric_key": "waste_landfill_tonnes",
+      "expected_outcome": "180.0"
+    },
+    {
+      "external_code": "INQ-022",
+      "expected_metric_key": "waste_diversion_pct",
+      "expected_outcome": "80.43"
+    },
+    {
+      "external_code": "INQ-023",
+      "expected_metric_key": "business_travel_pkm",
+      "expected_outcome": "620000.0"
+    },
+    {
+      "external_code": "INQ-024",
+      "expected_metric_key": "employee_commuting_km",
+      "expected_outcome": "1850000.0"
+    },
+    {
+      "external_code": "INQ-025",
+      "expected_metric_key": "freight_road_tkm",
+      "expected_outcome": "2400000.0"
+    },
+    {
+      "external_code": "INQ-026",
+      "expected_metric_key": "purchased_goods_usd",
+      "expected_outcome": "28500000.0"
+    },
+    {
+      "external_code": "INQ-027",
+      "expected_metric_key": "total_employees",
+      "expected_outcome": "1450.0"
+    },
+    {
+      "external_code": "INQ-028",
+      "expected_metric_key": "female_employees_pct",
+      "expected_outcome": "31.4"
+    },
+    {
+      "external_code": "INQ-029",
+      "expected_metric_key": "ltifr",
+      "expected_outcome": "0.42"
+    },
+    {
+      "external_code": "INQ-030",
+      "expected_metric_key": "fatalities_count",
+      "expected_outcome": "0.0"
+    },
+    {
+      "external_code": "INQ-031",
+      "expected_metric_key": "board_independence_pct",
+      "expected_outcome": "50.0"
+    },
+    {
+      "external_code": "INQ-032",
+      "expected_metric_key": "board_female_pct",
+      "expected_outcome": "25.0"
+    },
+    {
+      "external_code": "INQ-033",
+      "expected_metric_key": "anti_corruption_training_pct",
+      "expected_outcome": "96.5"
+    },
+    {
+      "external_code": "INQ-034",
+      "expected_metric_key": "whistleblower_policy",
+      "expected_outcome": "TEXT"
+    },
+    {
+      "external_code": "INQ-035",
+      "expected_metric_key": "organizational_boundary",
+      "expected_outcome": "TEXT"
+    },
+    {
+      "external_code": "INQ-036",
+      "expected_metric_key": "net_zero_target_year",
+      "expected_outcome": "2040.0"
+    },
+    {
+      "external_code": "INQ-037",
+      "expected_metric_key": "revenue_musd",
+      "expected_outcome": "185.0"
+    },
+    {
+      "external_code": "INQ-038",
+      "expected_metric_key": "refrigerant_r134a_kg",
+      "expected_outcome": "MISSING_DISCLOSURE"
+    },
+    {
+      "external_code": "INQ-039",
+      "expected_metric_key": null,
+      "expected_outcome": "MISSING_DISCLOSURE"
+    },
+    {
+      "external_code": "INQ-040",
+      "expected_metric_key": null,
+      "expected_outcome": "MISSING_DISCLOSURE"
+    },
+    {
+      "external_code": "INQ-041",
+      "expected_metric_key": "electricity_purchased_mwh",
+      "expected_outcome": "18450.0"
+    },
+    {
+      "external_code": "INQ-042",
+      "expected_metric_key": "renewable_electricity_mwh",
+      "expected_outcome": "6240.0"
+    },
+    {
+      "external_code": "INQ-043",
+      "expected_metric_key": "renewable_energy_pct",
+      "expected_outcome": "33.82"
+    },
+    {
+      "external_code": "INQ-044",
+      "expected_metric_key": "diesel_liters",
+      "expected_outcome": "CONFLICT_ESCALATED"
+    },
+    {
+      "external_code": "INQ-045",
+      "expected_metric_key": "natural_gas_m3",
+      "expected_outcome": "145000.0"
+    },
+    {
+      "external_code": "INQ-046",
+      "expected_metric_key": "petrol_liters",
+      "expected_outcome": "14200.0"
+    },
+    {
+      "external_code": "INQ-047",
+      "expected_metric_key": "lpg_kg",
+      "expected_outcome": "3200.0"
+    },
+    {
+      "external_code": "INQ-048",
+      "expected_metric_key": "refrigerant_r410a_kg",
+      "expected_outcome": "45.0"
+    },
+    {
+      "external_code": "INQ-049",
+      "expected_metric_key": "scope_1_tco2e",
+      "expected_outcome": "431.9794"
+    },
+    {
+      "external_code": "INQ-050",
+      "expected_metric_key": "scope_2_location_tco2e",
+      "expected_outcome": "13413.15"
+    }
+  ]
+}

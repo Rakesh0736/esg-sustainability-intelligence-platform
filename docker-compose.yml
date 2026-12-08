@@ -1,0 +1,22 @@
+services:
+  esg-platform:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: esg-intelligence-platform
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_ENV=production
+      - DATABASE_URL=sqlite:////app/data/esg_platform.db
+      - LLM_PROVIDER=${LLM_PROVIDER:-auto}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - EMISSION_FACTOR_VERSION=2025.1
+    volumes:
+      - esg_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  esg_data:

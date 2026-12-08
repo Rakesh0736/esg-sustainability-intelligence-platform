@@ -1,0 +1,51 @@
+Inquiry_Code,Prompt_Text,ESG_Domain,Reporting_Std,Expected_Measure
+INQ-001,What is the total purchased grid electricity consumed in FY2025?,Environmental,BRSR-P6-E1,MWh
+INQ-002,How much renewable solar or wind PPA electricity was consumed?,Environmental,BRSR-P6-E1,MWh
+INQ-003,What percentage of total electricity came from renewable sources?,Environmental,IFRS-S2-33,%
+INQ-004,Report total diesel fuel consumed across DG sets and operations.,Environmental,GRI-302-1,liters
+INQ-005,State the total natural gas consumption in cubic meters.,Environmental,GRI-302-1,m3
+INQ-006,Report petrol / gasoline consumed by corporate fleet vehicles.,Environmental,GRI-302-1,liters
+INQ-007,What was the total LPG fuel consumption?,Environmental,GRI-302-1,kg
+INQ-008,How much R-410A refrigerant was topped up or leaked?,Environmental,GRI-305-1,kg
+INQ-009,Report total Scope 1 direct GHG emissions (tCO2e).,Environmental,GRI-305-1,tCO2e
+INQ-010,Report Scope 2 location-based GHG emissions using grid average factor.,Environmental,GRI-305-2,tCO2e
+INQ-011,Report Scope 2 market-based GHG emissions accounting for PPAs and I-RECs.,Environmental,GHGP-S2-DUAL,tCO2e
+INQ-012,What are total Scope 3 value chain GHG emissions?,Environmental,IFRS-S2-29a,tCO2e
+INQ-013,Provide combined Scope 1 + Scope 2 location-based emissions.,Environmental,BRSR-P6-E6,tCO2e
+INQ-014,What is the GHG emissions intensity per employee (FTE)?,Environmental,GRI-305-4,tCO2e/employee
+INQ-015,State GHG emissions intensity per million USD revenue.,Environmental,BRSR-P6-E6,tCO2e/MUSD
+INQ-016,What is total water withdrawal across operations?,Environmental,BRSR-P6-E2,m3
+INQ-017,How much water was recycled and reused through ETP/ZLD?,Environmental,BRSR-P6-E2,m3
+INQ-018,What percentage of total water was recycled?,Environmental,ESRS-E3-4,%
+INQ-019,What was the total operational waste generated?,Environmental,GRI-306-3,tonnes
+INQ-020,How many tonnes of operational waste were recycled or diverted?,Environmental,GRI-306-3,tonnes
+INQ-021,How many tonnes of waste were sent to landfill?,Environmental,GRI-306-5,tonnes
+INQ-022,What is the operational waste diversion rate (%)?,Environmental,BRSR-P6-E9,%
+INQ-023,Report total business air travel distance in passenger-km.,Environmental,GHGP-S1-S3,passenger-km
+INQ-024,Report employee commuting distance in km.,Environmental,GHGP-S1-S3,km
+INQ-025,State total upstream and downstream road freight transport.,Environmental,GHGP-S1-S3,tonne-km
+INQ-026,State annual purchased goods & services procurement spend.,Environmental,GHGP-S1-S3,USD
+INQ-027,What is the total permanent employee headcount?,Social,BRSR-P3-S2,employees
+INQ-028,What percentage of the workforce identifies as female?,Social,GRI-405-1,%
+INQ-029,What is the Lost Time Injury Frequency Rate (LTIFR)?,Social,BRSR-P3-S1,ratio
+INQ-030,How many work-related fatalities occurred during the period?,Social,GRI-403-9,count
+INQ-031,What percentage of the Board of Directors is independent?,Governance,BRSR-P1-G1,%
+INQ-032,What percentage of Board seats are held by women?,Governance,GRI-405-1,%
+INQ-033,What percentage of employees completed anti-corruption training?,Governance,ESRS-G1-1,%
+INQ-034,Does the organization have an active whistleblower / vigil mechanism?,Governance,BRSR-P1-G1,text
+INQ-035,Define the GHG organizational & consolidation boundary used.,Governance,GHGP-BOUNDARY,text
+INQ-036,What is the company's stated net-zero target year?,Governance,IFRS-S2-33,year
+INQ-037,State annual corporate revenue in million USD.,Governance,BRSR-GEN,MUSD
+INQ-038,How much R-134a refrigerant leakage was recorded?,Environmental,GRI-305-1,kg
+INQ-039,Report biodiversity protected area land overlap in hectares.,Environmental,GRI-304-1,ha
+INQ-040,Report Scope 3 Category 15 financed investments emissions.,Environmental,IFRS-S2-29a,tCO2e
+INQ-041,Sustainability disclosure request — What is the total purchased grid electricity consumed in FY2025,Environmental,BRSR-P6-E1,MWh
+INQ-042,Enterprise KPI check: How much renewable solar or wind PPA electricity was consumed,Environmental,BRSR-P6-E1,MWh
+INQ-043,Supply chain / ESG rating item: What percentage of total electricity came from renewable sources,Environmental,IFRS-S2-33,%
+INQ-044,Board ESG committee review: Report total diesel fuel consumed across DG sets and operations.,Environmental,GRI-302-1,liters
+INQ-045,Regulatory filing prompt (GRI-302-1): State the total natural gas consumption in cubic meters.,Environmental,GRI-302-1,m3
+INQ-046,Please disclose Report petrol / gasoline consumed by corporate fleet vehicles.,Environmental,GRI-302-1,liters
+INQ-047,"For GRI-302-1 assurance, provide What was the total LPG fuel consumption",Environmental,GRI-302-1,kg
+INQ-048,Indicate the verified FY2025 figure for: How much R-410A refrigerant was topped up or leaked,Environmental,GRI-305-1,kg
+INQ-049,Audit inquiry (INQ-049): Report total Scope 1 direct GHG emissions (tCO2e).,Environmental,GRI-305-1,tCO2e
+INQ-050,Sustainability disclosure request — Report Scope 2 location-based GHG emissions using grid average factor.,Environmental,GRI-305-2,tCO2e

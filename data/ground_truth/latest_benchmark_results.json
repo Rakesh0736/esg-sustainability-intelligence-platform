@@ -1,0 +1,23 @@
+{
+  "available": true,
+  "dataset": "Meridian GreenTech Ltd. FY2025 (Digital PDF + Scanned OCR PDF + Multi-Sheet Excel w/ Hidden Sheet & Formulas + DOCX)",
+  "extraction_accuracy_pct": 100.0,
+  "extraction_matched": "16/16",
+  "autofill_accuracy_pct": 86.0,
+  "autofill_matched": "43/50",
+  "evidence_coverage_pct": 100.0,
+  "validation_pass_rate_pct": 100.0,
+  "validation_checks_passed": "7/7",
+  "conflicts_detected": [
+    "diesel_liters",
+    "water_withdrawal_m3"
+  ],
+  "benchmark_50q_latency_ms": 5384.78,
+  "stress_test_350q": {
+    "total_questions": 350,
+    "answered": 270,
+    "conflict_escalated": 18,
+    "missing_disclosure": 62,
+    "total_pipeline_latency_ms": 4078.87
+  }
+}

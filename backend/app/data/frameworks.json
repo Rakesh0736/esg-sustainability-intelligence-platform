@@ -1,0 +1,295 @@
+{
+  "version": "2025.1",
+  "frameworks": {
+    "BRSR": {
+      "name": "SEBI Business Responsibility and Sustainability Reporting (BRSR Core & Comprehensive)",
+      "jurisdiction": "India",
+      "requirements": [
+        {
+          "code": "BRSR-P6-E1",
+          "title": "Total Energy Consumption & Energy Intensity",
+          "pillar": "Environmental",
+          "mandatory": true,
+          "material_topics": ["energy", "emissions", "manufacturing"],
+          "required_metrics": ["electricity_purchased_mwh", "renewable_electricity_mwh", "energy_intensity"],
+          "applicability": {"min_employees": 0},
+          "validation": {"min_value": 0}
+        },
+        {
+          "code": "BRSR-P6-E2",
+          "title": "Water Withdrawal, Consumption & Zero Liquid Discharge (ZLD)",
+          "pillar": "Environmental",
+          "mandatory": true,
+          "material_topics": ["water", "manufacturing"],
+          "required_metrics": ["water_withdrawal_m3", "water_recycled_m3"],
+          "applicability": {"min_employees": 0},
+          "validation": {"min_value": 0}
+        },
+        {
+          "code": "BRSR-P6-E6",
+          "title": "Scope 1 and Scope 2 GHG Emissions & Intensity",
+          "pillar": "Environmental",
+          "mandatory": true,
+          "material_topics": ["emissions", "climate"],
+          "required_metrics": ["scope_1_tco2e", "scope_2_location_tco2e", "ghg_intensity_revenue"],
+          "applicability": {"min_employees": 0},
+          "validation": {"min_value": 0}
+        },
+        {
+          "code": "BRSR-P6-E7",
+          "title": "Scope 3 Value Chain GHG Emissions",
+          "pillar": "Environmental",
+          "mandatory": false,
+          "material_topics": ["emissions", "supply_chain"],
+          "required_metrics": ["scope_3_tco2e"],
+          "applicability": {"listed_or_large": true},
+          "validation": {"min_value": 0}
+        },
+        {
+          "code": "BRSR-P6-E9",
+          "title": "Waste Generated, Recycled & Disposal Mix",
+          "pillar": "Environmental",
+          "mandatory": true,
+          "material_topics": ["waste", "manufacturing"],
+          "required_metrics": ["waste_total_tonnes", "waste_recycled_tonnes"],
+          "applicability": {"min_employees": 0},
+          "validation": {"min_value": 0}
+        },
+        {
+          "code": "BRSR-P3-S1",
+          "title": "Workforce Safety (LTIFR) & Zero Fatalities",
+          "pillar": "Social",
+          "mandatory": true,
+          "material_topics": ["safety", "workforce"],
+          "required_metrics": ["ltifr", "fatalities_count"],
+          "applicability": {"min_employees": 10},
+          "validation": {"max_fatalities": 0}
+        },
+        {
+          "code": "BRSR-P3-S2",
+          "title": "Gender Diversity & Female Representation",
+          "pillar": "Social",
+          "mandatory": true,
+          "material_topics": ["diversity", "workforce"],
+          "required_metrics": ["total_employees", "female_employees_pct"],
+          "applicability": {"min_employees": 10},
+          "validation": {"min_value": 0, "max_value": 100}
+        },
+        {
+          "code": "BRSR-P1-G1",
+          "title": "Anti-Bribery, Whistleblower & Ethics Governance",
+          "pillar": "Governance",
+          "mandatory": true,
+          "material_topics": ["governance", "ethics"],
+          "required_metrics": ["whistleblower_policy", "board_independence_pct"],
+          "applicability": {"min_employees": 0},
+          "validation": {"min_board_independence_pct": 33.3}
+        }
+      ]
+    },
+    "GRI": {
+      "name": "GRI Universal & Topic Standards (2021/2024)",
+      "jurisdiction": "Global",
+      "requirements": [
+        {
+          "code": "GRI-302-1",
+          "title": "Energy consumption within the organization",
+          "pillar": "Environmental",
+          "mandatory": true,
+          "material_topics": ["energy"],
+          "required_metrics": ["electricity_purchased_mwh", "diesel_liters", "natural_gas_m3"],
+          "applicability": {},
+          "validation": {"min_value": 0}
+        },
+        {
+          "code": "GRI-303-3",
+          "title": "Water withdrawal by source",
+          "pillar": "Environmental",
+          "mandatory": true,
+          "material_topics": ["water"],
+          "required_metrics": ["water_withdrawal_m3"],
+          "applicability": {},
+          "validation": {"min_value": 0}
+        },
+        {
+          "code": "GRI-305-1",
+          "title": "Direct (Scope 1) GHG emissions",
+          "pillar": "Environmental",
+          "mandatory": true,
+          "material_topics": ["emissions"],
+          "required_metrics": ["scope_1_tco2e"],
+          "applicability": {},
+          "validation": {"min_value": 0}
+        },
+        {
+          "code": "GRI-305-2",
+          "title": "Energy indirect (Scope 2) GHG emissions (Location & Market)",
+          "pillar": "Environmental",
+          "mandatory": true,
+          "material_topics": ["emissions"],
+          "required_metrics": ["scope_2_location_tco2e", "scope_2_market_tco2e"],
+          "applicability": {},
+          "validation": {"min_value": 0}
+        },
+        {
+          "code": "GRI-305-3",
+          "title": "Other indirect (Scope 3) GHG emissions",
+          "pillar": "Environmental",
+          "mandatory": false,
+          "material_topics": ["emissions", "supply_chain"],
+          "required_metrics": ["scope_3_tco2e"],
+          "applicability": {},
+          "validation": {"min_value": 0}
+        },
+        {
+          "code": "GRI-306-3",
+          "title": "Waste generated & diverted from disposal",
+          "pillar": "Environmental",
+          "mandatory": true,
+          "material_topics": ["waste"],
+          "required_metrics": ["waste_total_tonnes", "waste_recycled_tonnes"],
+          "applicability": {},
+          "validation": {"min_value": 0}
+        },
+        {
+          "code": "GRI-403-9",
+          "title": "Work-related injuries & LTIFR",
+          "pillar": "Social",
+          "mandatory": true,
+          "material_topics": ["safety"],
+          "required_metrics": ["ltifr", "fatalities_count"],
+          "applicability": {},
+          "validation": {"max_fatalities": 0}
+        },
+        {
+          "code": "GRI-405-1",
+          "title": "Diversity of governance bodies and employees",
+          "pillar": "Social",
+          "mandatory": true,
+          "material_topics": ["diversity"],
+          "required_metrics": ["female_employees_pct", "board_female_pct"],
+          "applicability": {},
+          "validation": {"min_value": 0, "max_value": 100}
+        }
+      ]
+    },
+    "IFRS_S1_S2": {
+      "name": "ISSB IFRS S1 (General) & IFRS S2 (Climate-related Disclosures)",
+      "jurisdiction": "Global",
+      "requirements": [
+        {
+          "code": "IFRS-S2-29a",
+          "title": "Absolute Gross Scope 1, 2 (Location & Market), and 3 GHG Emissions",
+          "pillar": "Environmental",
+          "mandatory": true,
+          "material_topics": ["emissions", "climate"],
+          "required_metrics": ["scope_1_tco2e", "scope_2_location_tco2e", "scope_2_market_tco2e", "scope_3_tco2e"],
+          "applicability": {},
+          "validation": {"min_value": 0}
+        },
+        {
+          "code": "IFRS-S2-29b",
+          "title": "GHG Protocol Measurement Approach, Boundary & Emission Factors",
+          "pillar": "Governance",
+          "mandatory": true,
+          "material_topics": ["emissions", "governance"],
+          "required_metrics": ["organizational_boundary", "emission_factor_source"],
+          "applicability": {},
+          "validation": {}
+        },
+        {
+          "code": "IFRS-S2-33",
+          "title": "Climate Transition Targets & Base Year Progress",
+          "pillar": "Governance",
+          "mandatory": true,
+          "material_topics": ["climate", "governance"],
+          "required_metrics": ["net_zero_target_year", "renewable_energy_pct"],
+          "applicability": {},
+          "validation": {}
+        }
+      ]
+    },
+    "ESRS": {
+      "name": "EU Corporate Sustainability Reporting Directive (CSRD / ESRS E1, S1, G1)",
+      "jurisdiction": "EU",
+      "requirements": [
+        {
+          "code": "ESRS-E1-6",
+          "title": "Gross Scopes 1, 2, 3 and Total GHG emissions",
+          "pillar": "Environmental",
+          "mandatory": true,
+          "material_topics": ["emissions", "climate"],
+          "required_metrics": ["scope_1_tco2e", "scope_2_location_tco2e", "scope_2_market_tco2e", "scope_3_tco2e"],
+          "applicability": {"eu_nexus_or_global_scope": true},
+          "validation": {"min_value": 0}
+        },
+        {
+          "code": "ESRS-E3-4",
+          "title": "Water consumption and recycled water intensity",
+          "pillar": "Environmental",
+          "mandatory": true,
+          "material_topics": ["water"],
+          "required_metrics": ["water_withdrawal_m3", "water_recycled_m3"],
+          "applicability": {"eu_nexus_or_global_scope": true},
+          "validation": {"min_value": 0}
+        },
+        {
+          "code": "ESRS-S1-14",
+          "title": "Health and safety metrics (LTIFR, fatalities, training)",
+          "pillar": "Social",
+          "mandatory": true,
+          "material_topics": ["safety"],
+          "required_metrics": ["ltifr", "fatalities_count"],
+          "applicability": {"eu_nexus_or_global_scope": true},
+          "validation": {"max_fatalities": 0}
+        },
+        {
+          "code": "ESRS-G1-1",
+          "title": "Business conduct, anti-corruption & board oversight",
+          "pillar": "Governance",
+          "mandatory": true,
+          "material_topics": ["governance", "ethics"],
+          "required_metrics": ["whistleblower_policy", "anti_corruption_training_pct"],
+          "applicability": {"eu_nexus_or_global_scope": true},
+          "validation": {"min_anti_corruption_training_pct": 80.0}
+        }
+      ]
+    },
+    "GHG_PROTOCOL": {
+      "name": "GHG Protocol Corporate Accounting & Scope 2 / Scope 3 Standards",
+      "jurisdiction": "Global",
+      "requirements": [
+        {
+          "code": "GHGP-BOUNDARY",
+          "title": "Organizational & Operational Boundary Definition",
+          "pillar": "Governance",
+          "mandatory": true,
+          "material_topics": ["emissions"],
+          "required_metrics": ["organizational_boundary"],
+          "applicability": {},
+          "validation": {}
+        },
+        {
+          "code": "GHGP-S2-DUAL",
+          "title": "Scope 2 Dual Reporting (Location-Based AND Market-Based)",
+          "pillar": "Environmental",
+          "mandatory": true,
+          "material_topics": ["emissions", "energy"],
+          "required_metrics": ["scope_2_location_tco2e", "scope_2_market_tco2e"],
+          "applicability": {},
+          "validation": {"min_value": 0}
+        },
+        {
+          "code": "GHGP-S1-S3",
+          "title": "Scope 1 Direct & Relevant Scope 3 Categories",
+          "pillar": "Environmental",
+          "mandatory": true,
+          "material_topics": ["emissions"],
+          "required_metrics": ["scope_1_tco2e", "scope_3_tco2e"],
+          "applicability": {},
+          "validation": {"min_value": 0}
+        }
+      ]
+    }
+  }
+}

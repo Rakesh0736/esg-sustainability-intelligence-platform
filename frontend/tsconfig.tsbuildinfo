@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/components/chartsandkpis.tsx","./src/components/loginview.tsx","./src/components/markdownreportview.tsx","./src/components/pipelinestagetrack.tsx","./src/components/profileview.tsx","./src/components/ui.tsx"],"version":"5.9.3"}
